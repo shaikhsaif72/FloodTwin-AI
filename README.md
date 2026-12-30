@@ -38,5 +38,4 @@ Default Cell B: 70 mm rain in one hour, 40% available capacity, 75% outlet facto
 Inspection feedback is held in memory and clears on reset or reload. No real inspection history, live monitoring or trained model is included.
 
 ## Sources
-
-Map © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Preserve this attribution on the website. The location reference is from MCGM signal works tender, p. 65: https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000008816_071221.pdf#page=65
+Map © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Preserve this attribution on the website. The location reference is from MCGM signal works tender, p. 65: https://www.mcgm.gov.in/irj/go/km/docs/documents/Tenders/ETH/ETH_7000008816_071221.pdf#page=65 
